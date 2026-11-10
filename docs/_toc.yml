@@ -1,6 +1,10 @@
 format: jb-book
 root: home
 parts:
+  - caption: Malaria Vector Genome Observatory
+    chapters:
+    - file: general/data-access
+    - file: general/terms-of-use
   - caption: Workshop 1
     chapters:
     - file: workshop-1/about
@@ -68,7 +72,4 @@ parts:
     - file: advanced-training-materials/funestus_IR
     - file: advanced-training-materials/detecting-population-structure-using-pca
     - file: advanced-training-materials/surveillance
-  - caption: Malaria Vector Genome Observatory
-    chapters:
-    - file: general/data-access
-    - file: advanced-training-materials/unrestricted
+
