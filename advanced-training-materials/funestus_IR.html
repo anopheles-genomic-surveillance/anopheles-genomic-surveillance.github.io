@@ -490,11 +490,6 @@ document.write(`
             <nav aria-label="Page">
                 <ul class="visible nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#learning-objectives">Learning objectives</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#lecture">Lecture?</a><ul class="nav section-nav flex-column">
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#english">English</a></li>
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#francais">Français</a></li>
-</ul>
-</li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#setup">Setup</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#voltage-gated-sodium-channel">Voltage-gated sodium channel</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#selection-scans">Selection scans</a></li>
@@ -518,7 +513,6 @@ document.write(`
 <section id="signals-of-insecticide-resistance-in-anopheles-funestus">
 <h1>Signals of insecticide resistance in <em>Anopheles funestus</em><a class="headerlink" href="#signals-of-insecticide-resistance-in-anopheles-funestus" title="Permalink to this heading">#</a></h1>
 <p><strong>Theme: Analysis</strong></p>
-<p><strong>DISCLAIMER: This is work in progress and subject to change and updates.</strong></p>
 <p>This module provides a quick overview of various methods that can be used to detect and analyse signals of insecticide resistance in whole-genome sequenced <em>Anopheles funestus</em> mosquitoes using the <em>Af1</em> resource.</p>
 <p>The goal of this module is to show an example of a possible analysis plan using the <em>Af1</em> resource. This analysis plan is not exhaustive and will need to be adapted to the specific questions one is interested in but it should provide a solid basis on which to build further analyses.</p>
 <p>A certain degree of familiarity with the content of the training course on <em>Anopheles gambiae s.l.</em> is expected. Many of the concepts presented in this module were introduced in the training course and we will refer to the relevant workshop and module instead of giving detailed explanations.</p>
@@ -532,16 +526,6 @@ document.write(`
 <li><p>Analyse CNVs at important loci.</p></li>
 <li><p>Use haplotypes to detect gene flow between populations.</p></li>
 </ul>
-</section>
-<section id="lecture">
-<h2>Lecture?<a class="headerlink" href="#lecture" title="Permalink to this heading">#</a></h2>
-<section id="english">
-<h3>English<a class="headerlink" href="#english" title="Permalink to this heading">#</a></h3>
-</section>
-<section id="francais">
-<h3>Français<a class="headerlink" href="#francais" title="Permalink to this heading">#</a></h3>
-<p>Please note that the code in the cells below might differ from that shown in the video. This can happen because Python packages and their dependencies change due to updates, necessitating tweaks to the code.</p>
-</section>
 </section>
 <section id="setup">
 <h2>Setup<a class="headerlink" href="#setup" title="Permalink to this heading">#</a></h2>
@@ -605,7 +589,7 @@ document.write(`
 </div>
 </div>
 </div>
-<p>None of the mutations that we observe is kdr-east or west (<strong>Do we need to say what it would be?</strong>) and no mutation is frequent enough to be a plausible cause of insecticide resistance. Indeed, if we look more closely at [2] and [3], no mutation of VGSC was connected to pyrethroid resistance. We are thus going to ignore what we know about insecticide resistance in <em>An. gambiae</em> (while still remembering the methods that we applied to it) and investigate <em>An. funestus</em> with a fresh mind.</p>
+<p>None of the mutations that we observe is kdr-east or west and no mutation is frequent enough to be a plausible cause of insecticide resistance. Indeed, if we look more closely at [2] and [3], no mutation of VGSC was connected to pyrethroid resistance. We are thus going to ignore what we know about insecticide resistance in <em>An. gambiae</em> (while still remembering the methods that we applied to it) and investigate <em>An. funestus</em> with a fresh mind.</p>
 </section>
 <section id="selection-scans">
 <h2>Selection scans<a class="headerlink" href="#selection-scans" title="Permalink to this heading">#</a></h2>
@@ -744,7 +728,7 @@ document.write(`
 </div>
 </div>
 </div>
-<p>The SNP of interest this time is L143F (<strong>I think</strong>) which is fixed in Benin and at high frequency in Kinshasa (DRC), Ashanti (Ghana) and Ogun (Nigeria) and present at lower frequencies in many other places.</p>
+<p>The SNP of interest this time is L143F which is fixed in Benin and at high frequency in Kinshasa (DRC), Ashanti (Ghana) and Ogun (Nigeria) and present at lower frequencies in many other places.</p>
 <p>Finally, let’s look at dgk.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
@@ -930,7 +914,7 @@ document.write(`
 </div>
 </div>
 <p>In the DRC, however, we observe that some haplotypes are widely shared within each region, which is consistent with it being under selection, but the haplotypes are not shared accross the country at all.
-Let’s show the same results using haplotype networks. (<strong>Except they don’t show on bespin</strong>)</p>
+Let’s show the same results using haplotype networks.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">af1</span><span class="o">.</span><span class="n">plot_haplotype_network</span><span class="p">(</span>
@@ -1019,11 +1003,6 @@ Let’s show the same results using haplotype networks. (<strong>Except they don
   <nav class="bd-toc-nav page-toc">
     <ul class="visible nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#learning-objectives">Learning objectives</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#lecture">Lecture?</a><ul class="nav section-nav flex-column">
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#english">English</a></li>
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#francais">Français</a></li>
-</ul>
-</li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#setup">Setup</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#voltage-gated-sodium-channel">Voltage-gated sodium channel</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#selection-scans">Selection scans</a></li>
