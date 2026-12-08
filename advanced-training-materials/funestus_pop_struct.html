@@ -593,7 +593,7 @@ document.write(`
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">region</span> <span class="o">=</span> <span class="s2">"2RL:60,000,000-100,000,000"</span>
-<span class="n">n_snps</span> <span class="o">=</span> <span class="mi">100_000</span>
+<span class="n">n_snps</span> <span class="o">=</span> <span class="mi">10_000</span>
 </pre></div>
 </div>
 </div>
@@ -621,7 +621,7 @@ document.write(`
     <span class="n">region</span><span class="o">=</span><span class="n">region</span><span class="p">,</span>
     <span class="n">n_snps</span><span class="o">=</span><span class="n">n_snps</span><span class="p">,</span>
     <span class="n">sample_query</span> <span class="o">=</span> <span class="s2">"country == 'Mozambique'"</span><span class="p">,</span>
-    <span class="n">sample_sets</span> <span class="o">=</span> <span class="s2">"1.0"</span><span class="p">,</span>
+    <span class="n">sample_sets</span> <span class="o">=</span> <span class="p">[</span><span class="s2">"1240-VO-MZ-KOEKEMOER-VMF00101"</span><span class="p">,</span> <span class="s2">"1235-VO-MZ-PAAIJMANS-VMF00094"</span><span class="p">],</span>
     <span class="n">color</span><span class="o">=</span><span class="s2">"admin1_name"</span><span class="p">,</span>
 <span class="p">)</span>
 </pre></div>
@@ -635,7 +635,7 @@ document.write(`
     <span class="n">region</span><span class="o">=</span><span class="n">region</span><span class="p">,</span>
     <span class="n">n_snps</span><span class="o">=</span><span class="n">n_snps</span><span class="p">,</span>
     <span class="n">sample_query</span> <span class="o">=</span> <span class="s2">"country == 'Ghana'"</span><span class="p">,</span>
-    <span class="n">sample_sets</span> <span class="o">=</span> <span class="s2">"1.0"</span><span class="p">,</span>
+    <span class="n">sample_sets</span> <span class="o">=</span> <span class="p">[</span><span class="s2">"1231-VO-MULTI-WONDJI-VMF00043"</span><span class="p">,</span> <span class="s2">"1229-VO-GH-DADZIE-VMF00095"</span><span class="p">],</span>
     <span class="n">color</span><span class="o">=</span><span class="s2">"admin1_name"</span><span class="p">,</span>
 <span class="p">)</span>
 </pre></div>
@@ -650,7 +650,7 @@ document.write(`
     <span class="n">region</span><span class="o">=</span><span class="n">region</span><span class="p">,</span>
     <span class="n">n_snps</span><span class="o">=</span><span class="n">n_snps</span><span class="p">,</span>
     <span class="n">sample_query</span> <span class="o">=</span> <span class="s2">"country == 'Democratic Republic of the Congo'"</span><span class="p">,</span>
-    <span class="n">sample_sets</span> <span class="o">=</span> <span class="s2">"1.0"</span><span class="p">,</span>
+    <span class="n">sample_sets</span> <span class="o">=</span> <span class="p">[</span><span class="s2">"1240-VO-CD-KOEKEMOER-VMF00099"</span><span class="p">,</span> <span class="s2">"1231-VO-MULTI-WONDJI-VMF00043"</span><span class="p">],</span>
     <span class="n">color</span><span class="o">=</span><span class="s2">"admin1_name"</span><span class="p">,</span>
 <span class="p">)</span>
 </pre></div>
@@ -664,7 +664,7 @@ document.write(`
     <span class="n">region</span><span class="o">=</span><span class="n">region</span><span class="p">,</span>
     <span class="n">n_snps</span><span class="o">=</span><span class="n">n_snps</span><span class="p">,</span>
     <span class="n">sample_query</span> <span class="o">=</span> <span class="s2">"country in ['Kenya', 'Uganda', 'Central African Republic', 'Cameroon', 'Democratic Republic of the Congo'] and admin1_name != 'Kinshasa'"</span><span class="p">,</span>
-    <span class="n">sample_sets</span> <span class="o">=</span> <span class="s2">"1.0"</span><span class="p">,</span>
+    <span class="n">sample_sets</span> <span class="o">=</span> <span class="p">[</span><span class="s2">"1232-VO-KE-OCHOMO-VMF00044"</span><span class="p">,</span> <span class="s2">"1231-VO-MULTI-WONDJI-VMF00043"</span><span class="p">,</span> <span class="s2">"1230-VO-GA-CF-AYALA-VMF00045"</span><span class="p">,</span> <span class="s2">"1240-VO-CD-KOEKEMOER-VMF00099"</span><span class="p">],</span>
     <span class="n">color</span><span class="o">=</span><span class="s2">"country"</span><span class="p">,</span>
 <span class="p">)</span>
 </pre></div>
@@ -679,7 +679,7 @@ document.write(`
     <span class="n">region</span><span class="o">=</span><span class="n">region</span><span class="p">,</span> 
     <span class="n">n_snps</span><span class="o">=</span><span class="n">n_snps</span><span class="p">,</span> 
     <span class="n">sample_query</span> <span class="o">=</span> <span class="s2">"country in ['Kenya', 'Uganda', 'Central African Republic', 'Cameroon', 'Democratic Republic of the Congo'] and admin1_name != 'Kinshasa'"</span><span class="p">,</span>
-    <span class="n">sample_sets</span> <span class="o">=</span> <span class="s2">"1.0"</span><span class="p">,</span>
+    <span class="n">sample_sets</span> <span class="o">=</span> <span class="p">[</span><span class="s2">"1232-VO-KE-OCHOMO-VMF00044"</span><span class="p">,</span> <span class="s2">"1231-VO-MULTI-WONDJI-VMF00043"</span><span class="p">,</span> <span class="s2">"1230-VO-GA-CF-AYALA-VMF00045"</span><span class="p">,</span> <span class="s2">"1240-VO-CD-KOEKEMOER-VMF00099"</span><span class="p">],</span>
 <span class="p">)</span>
 <span class="n">af1</span><span class="o">.</span><span class="n">plot_pca_coords</span><span class="p">(</span><span class="n">pca_df</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">"country"</span><span class="p">)</span>
 </pre></div>
@@ -704,6 +704,7 @@ document.write(`
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">df_stats_admin1_year</span><span class="o">=</span> <span class="n">af1</span><span class="o">.</span><span class="n">diversity_stats</span><span class="p">(</span>
     <span class="n">sample_query</span><span class="o">=</span><span class="s2">"release == '1.0' and country in ['Democratic Republic of the Congo', 'Ghana', 'Mozambique']"</span><span class="p">,</span>
+    <span class="n">sample_sets</span><span class="o">=</span><span class="p">[</span><span class="s2">"1240-VO-CD-KOEKEMOER-VMF00099"</span><span class="p">,</span> <span class="s2">"1231-VO-MULTI-WONDJI-VMF00043"</span><span class="p">,</span> <span class="s2">"1229-VO-GH-DADZIE-VMF00095"</span><span class="p">,</span> <span class="s2">"1240-VO-MZ-KOEKEMOER-VMF00101"</span><span class="p">,</span> <span class="s2">"1235-VO-MZ-PAAIJMANS-VMF00094"</span><span class="p">],</span>
     <span class="n">cohorts</span><span class="o">=</span><span class="s2">"admin1_year"</span><span class="p">,</span>
     <span class="n">cohort_size</span><span class="o">=</span><span class="mi">10</span><span class="p">,</span>
     <span class="n">region</span><span class="o">=</span><span class="n">region</span><span class="p">,</span>
@@ -832,12 +833,13 @@ document.write(`
 </div>
 </div>
 <p>We can see clear differences in terms of diversity statistics between the various populations. All populations from Mozambique seem to have similar demographics, and maybe losing diversity. On the other hand, the diversity statistics look very different in the DRC and even more in Ghana between the two different populations.</p>
-<p>Let’s use the <em>An. gambiae</em> data as a comparison. It doesn’t contain any data from Mozambique so we will only use the data from the DRC and Ghana.</p>
+<p>Let’s use the <em>An. gambiae</em> data as a comparison.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">ag3</span> <span class="o">=</span> <span class="n">malariagen_data</span><span class="o">.</span><span class="n">Ag3</span><span class="p">()</span>
 <span class="n">df_stats_admin1_year_gam</span> <span class="o">=</span> <span class="n">ag3</span><span class="o">.</span><span class="n">diversity_stats</span><span class="p">(</span>
-    <span class="n">sample_query</span><span class="o">=</span><span class="s2">"release == '3.0' and country in ['Democratic Republic of the Congo', 'Ghana']"</span><span class="p">,</span>
+    <span class="n">sample_query</span><span class="o">=</span><span class="s2">"release == '3.0' and country in ['Democratic Republic of the Congo', 'Ghana', 'Mozambique']"</span><span class="p">,</span>
+    <span class="n">sample_sets</span><span class="o">=</span><span class="p">[</span><span class="s2">"AG1000G-CD"</span><span class="p">,</span> <span class="s2">"AG1000G-GH"</span><span class="p">,</span> <span class="s2">"AG1000G-MZ"</span><span class="p">],</span>
     <span class="n">cohorts</span><span class="o">=</span><span class="s2">"admin1_year"</span><span class="p">,</span>
     <span class="n">cohort_size</span><span class="o">=</span><span class="mi">10</span><span class="p">,</span>
     <span class="n">region</span><span class="o">=</span><span class="s2">"3L:15,000,000-41,000,000"</span><span class="p">,</span>
@@ -902,7 +904,7 @@ document.write(`
 </div>
 </div>
 <p><strong>VBS24195</strong> has, indeed, several much longer runs of homozygosity compared to <strong>VBS24539</strong>. One possible explanation is the presence of genes under selection in these regions, for example genes connected to insecticide resistance. Insecticide resistance will be analysed more thoroughly in <a class="reference external" href="https://anopheles-genomic-surveillance.github.io/advanced-training-materials/funestus_IR.html">Advanced Funestus - Insecticide resistance</a>.</p>
-<p>Using only a few samples is unlikely to give us a very representative picture of the situation so let’s use a more systematic approach. Beware, the following code may be very slow. We will only use 10 samples per cohort to make it slightly faster.</p>
+<p>Using only a few samples is unlikely to give us a very representative picture of the situation so let’s use a more systematic approach. Beware, the following code may be very slow. We will only use 5 samples per cohort to make it slightly faster.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">cohorts</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'Mozambique_north'</span><span class="p">:</span> <span class="s2">"release == '1.0' and location == 'Motinho'"</span><span class="p">,</span>
@@ -926,7 +928,7 @@ document.write(`
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">for</span> <span class="n">coh_name</span><span class="p">,</span> <span class="n">coh_query</span> <span class="ow">in</span> <span class="n">cohorts</span><span class="o">.</span><span class="n">items</span><span class="p">():</span>
-    <span class="k">for</span> <span class="n">sample</span> <span class="ow">in</span> <span class="nb">list</span><span class="p">(</span><span class="n">af1</span><span class="o">.</span><span class="n">sample_metadata</span><span class="p">()</span><span class="o">.</span><span class="n">query</span><span class="p">(</span><span class="n">coh_query</span><span class="p">)</span><span class="o">.</span><span class="n">sample_id</span><span class="p">)[:</span><span class="mi">10</span><span class="p">]:</span>
+    <span class="k">for</span> <span class="n">sample</span> <span class="ow">in</span> <span class="nb">list</span><span class="p">(</span><span class="n">af1</span><span class="o">.</span><span class="n">sample_metadata</span><span class="p">()</span><span class="o">.</span><span class="n">query</span><span class="p">(</span><span class="n">coh_query</span><span class="p">)</span><span class="o">.</span><span class="n">sample_id</span><span class="p">)[:</span><span class="mi">5</span><span class="p">]:</span>
         <span class="n">roh_df</span> <span class="o">=</span> <span class="n">af1</span><span class="o">.</span><span class="n">roh_hmm</span><span class="p">(</span>
             <span class="n">sample</span><span class="o">=</span><span class="n">sample</span><span class="p">,</span>
             <span class="n">region</span><span class="o">=</span><span class="s2">"3RL"</span><span class="p">,</span>
